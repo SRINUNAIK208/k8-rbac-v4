@@ -14,11 +14,11 @@ metadata:
   name: sa-sm 
   namespace: roboshop
 subjects:
-  kind: ServiceAccount 
+- kind: ServiceAccount 
   name: aws-secreat-manager 
   namespace: roboshop 
 roleRef:
-- kind: Role 
+  kind: Role 
   name: sa-sm 
   apiGroup: rbac.authorization.k8s.io 
 ---
