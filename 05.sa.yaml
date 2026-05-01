@@ -14,7 +14,7 @@ metadata:
   name: sa-sm 
   namespace: roboshop
 subjects:
-- kind: ServiceAccount 
+  kind: ServiceAccount 
   name: aws-secreat-manager 
   namespace: roboshop 
 roleRef:
